@@ -1,0 +1,1 @@
+PATTERN_PEDIDO = [r"\b2\d{5}\b"]
